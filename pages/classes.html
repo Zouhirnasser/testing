@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes | Iron Beast Gym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles/base.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <style>
+        .class-filters {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 10px 25px;
+            border: 1px solid var(--glass-border);
+            background: var(--glass);
+            color: white;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+
+        .class-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .class-card {
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .class-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .class-details {
+            padding: 25px;
+        }
+
+        .class-meta {
+            display: flex;
+            justify-content: space-between;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 50px;
+            background: var(--glass);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .schedule-table th,
+        .schedule-table td {
+            padding: 20px;
+            text-align: left;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .schedule-table th {
+            background: var(--bg-surface);
+            color: var(--primary-color);
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="../index.html" class="brand">IRON <span class="accent-text">BEAST</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="classes.html" class="active">Classes</a></li>
+                <li><a href="plans.html">Membership</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h1>OUR <span class="accent-text">CLASSES</span></h1>
+                <p>Join our high-energy sessions designed for all fitness levels.</p>
+            </div>
+
+            <div class="class-filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Cardio</button>
+                <button class="filter-btn">Strength</button>
+                <button class="filter-btn">CrossFit</button>
+                <button class="filter-btn">Yoga</button>
+            </div>
+
+            <div class="class-grid">
+                <div class="glass-card class-card">
+                    <div class="class-img" style="background-image: url('../assets/class-cardio.png');"></div>
+                    <div class="class-details">
+                        <div class="class-meta">
+                            <span>60 Min</span>
+                            <span>Advanced</span>
+                        </div>
+                        <h3>Beast Cardio</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">High-intensity interval training to burn
+                            maximum calories.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card class-card">
+                    <div class="class-img" style="background-image: url('../assets/hero-bg.png');"></div>
+                    <div class="class-details">
+                        <div class="class-meta">
+                            <span>45 Min</span>
+                            <span>Intermediate</span>
+                        </div>
+                        <h3>Power Lifting</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">Focus on compound movements to build raw
+                            strength.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card class-card">
+                    <div class="class-img" style="background-image: url('../assets/hero-bg.png');"></div>
+                    <div class="class-details">
+                        <div class="class-meta">
+                            <span>50 Min</span>
+                            <span>Beginner</span>
+                        </div>
+                        <h3>Zen Flow</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">Mobility and flexibility focused yoga for
+                            recovery.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top: 100px;">
+                <h2>WEEKLY <span class="accent-text">SCHEDULE</span></h2>
+            </div>
+
+            <div style="overflow-x: auto;">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                            <th>Thursday</th>
+                            <th>Friday</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>08:00 AM</td>
+                            <td>Cardio Blast</td>
+                            <td>-</td>
+                            <td>Cardio Blast</td>
+                            <td>-</td>
+                            <td>Cardio Blast</td>
+                        </tr>
+                        <tr>
+                            <td>10:00 AM</td>
+                            <td>-</td>
+                            <td>Power Lift</td>
+                            <td>-</td>
+                            <td>Power Lift</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>05:00 PM</td>
+                            <td>CrossFit</td>
+                            <td>Yoga</td>
+                            <td>CrossFit</td>
+                            <td>Yoga</td>
+                            <td>CrossFit</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Iron Beast Gym. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="../scripts/main.js"></script>
+</body>
+
+</html>

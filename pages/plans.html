@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Plans | Iron Beast Gym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles/base.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <style>
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .plan-card {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .plan-price {
+            font-size: 3rem;
+            font-weight: 900;
+            margin: 20px 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .plan-features {
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .plan-features li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .plan-features li::before {
+            content: "✓";
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .popular {
+            border: 2px solid var(--primary-color);
+            transform: scale(1.05);
+            position: relative;
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="../index.html" class="brand">IRON <span class="accent-text">BEAST</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="classes.html">Classes</a></li>
+                <li><a href="plans.html" class="active">Membership</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h1>CHOOSE YOUR <span class="accent-text">LEVEL</span></h1>
+                <p>Flexible plans tailored to your fitness journey.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Basic Plan -->
+                <div class="glass-card plan-card">
+                    <div>
+                        <h3>BASIC</h3>
+                        <div class="plan-price">$29<span style="font-size: 1rem; color: var(--text-muted);">/mo</span>
+                        </div>
+                        <ul class="plan-features">
+                            <li>Access to all gym equipment</li>
+                            <li>Locker room access</li>
+                            <li>1 Complimentary session</li>
+                            <li>Basic app access</li>
+                        </ul>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline">Select Plan</a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="glass-card plan-card popular">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div>
+                        <h3>PRO</h3>
+                        <div class="plan-price">$59<span style="font-size: 1rem; color: var(--text-muted);">/mo</span>
+                        </div>
+                        <ul class="plan-features">
+                            <li>All Basic features</li>
+                            <li>Unlimited classes</li>
+                            <li>Custom nutrition plan</li>
+                            <li>Priority support</li>
+                        </ul>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">Select Plan</a>
+                </div>
+
+                <!-- Elite Plan -->
+                <div class="glass-card plan-card">
+                    <div>
+                        <h3>ELITE</h3>
+                        <div class="plan-price">$99<span style="font-size: 1rem; color: var(--text-muted);">/mo</span>
+                        </div>
+                        <ul class="plan-features">
+                            <li>All Pro features</li>
+                            <li>Personal trainer (4 sessions)</li>
+                            <li>Recovery zone access</li>
+                            <li>Exclusive merch discounts</li>
+                        </ul>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Iron Beast Gym. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="../scripts/main.js"></script>
+</body>
+
+</html>

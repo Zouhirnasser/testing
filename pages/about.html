@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Iron Beast Gym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles/base.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <style>
+        .about-hero {
+            height: 400px;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../assets/hero-bg.png') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="../index.html" class="brand">IRON <span class="accent-text">BEAST</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="classes.html">Classes</a></li>
+                <li><a href="plans.html">Membership</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="about-hero">
+        <div class="container">
+            <h1>Our <span class="accent-text">Mission</span></h1>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container about-content">
+            <div class="about-text">
+                <h2 style="margin-bottom: 20px;">FORGED IN <span class="accent-text">IRON</span></h2>
+                <p>Iron Beast Gym was founded with a single goal: to provide a high-performance workspace for those
+                    serious about their fitness. We don't just offer machines; we offer a community of beasts dedicated
+                    to pushing boundaries.</p>
+                <br>
+                <p>Our facility features the best equipment in the industry, expert-led classes, and a vibe that
+                    motivates you to be your best self every single day.</p>
+            </div>
+            <div class="about-image">
+                <img src="../assets/hero-bg.png" alt="Gym Interior"
+                    style="border-radius: 12px; box-shadow: 0 0 30px rgba(255,0,0,0.2);">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Iron Beast Gym. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="../scripts/main.js"></script>
+</body>
+
+</html>
